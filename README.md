@@ -16,7 +16,9 @@ URL `https://mcp.lexlint.io/mcp`), then ask:
 > Use LexLint to lint the app at github.com/ungovr/lexlint-sample-chatbot. It
 > serves customers in California and the European Union. We built the AI
 > system, we process customer data for the businesses that buy it, and no
-> public body runs or buys it.
+> public body runs or buys it. The model provider and the stored transcripts
+> are in the United States, and EU customer data goes there under standard
+> contractual clauses. It is not meant for under-18s.
 
 Your assistant reads the code, confirms what the app does and where it
 operates, and LexLint returns findings tied to the laws that apply, each with
